@@ -10,7 +10,7 @@ This Wiki aims to provide a thorough documentation of the OSLO UML Transformer, 
 
 The Wiki covers a wide range of topics related to the OSLO UML Transformer. Here are some of the key areas that will be covered:
 
-1. Getting Started: A beginner-friendly guide to help you quickly get up and running with the tools of the OSLO UML Transformer, including an overview of the basic functionalities and examples.
+1. [Getting Started](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/wiki/Getting-Started): A beginner-friendly guide to help you quickly get up and running with the tools of the OSLO UML Transformer, including an overview of the basic functionalities and examples.
 
 2. [OSLO JSON-LD](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/wiki/OSLO-JSON%E2%80%90LD): The data model to which UML models are converted and artefacts generators expect as input
 
