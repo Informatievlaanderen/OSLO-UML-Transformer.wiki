@@ -12,8 +12,10 @@ The Wiki covers a wide range of topics related to the OSLO UML Transformer. Here
 
 1. Getting Started: A beginner-friendly guide to help you quickly get up and running with the tools of the OSLO UML Transformer, including an overview of the basic functionalities and examples.
 
-2. UML Transformation: A detailed explanation of how the OSLO UML Converter translates UML diagrams into a JSON-LD file.
+2. OSLO JSON-LD: The data model to which UML models are converted and artefacts generators expect as input
 
-3. Troubleshooting: Common issues and their solutions, along with troubleshooting tips and techniques to help you overcome any challenges you may encounter while using the OSLO UML Transformer.
+3. UML Transformation: A detailed explanation of how the OSLO UML Converter translates UML diagrams into a JSON-LD file.
 
-We encourage you to explore the different sections of this Wiki to make the most of the OSLO UML Transformer and enhance your software development process.
+4. Troubleshooting: Common issues and their solutions, along with troubleshooting tips and techniques to help you overcome any challenges you may encounter while using the OSLO UML Transformer.
+
+We encourage you to explore the different sections of this Wiki to make the most of the OSLO UML Transformer.
