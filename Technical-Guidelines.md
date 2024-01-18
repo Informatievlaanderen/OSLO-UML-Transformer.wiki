@@ -30,7 +30,7 @@ import 'module-alias/register';
 ````
 In our setup, this will typically be in de `runner.ts` file or in the `index.ts`, depending on the package.
 
-TypeScript Configuration
+### TypeScript Configuration
 For TypeScript to understand these aliases, you'll need to add a paths option to your tsconfig.json file:
 ```json
 {
