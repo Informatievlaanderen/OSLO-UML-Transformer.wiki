@@ -56,7 +56,7 @@ For TypeScript to understand these aliases, you'll need to add a paths option to
   }
 }
 ```
-Note: The paths in tsconfig.json should mirror the paths in your package.json file, but with an extra /* at the end of both the keys and values.
+Note: The paths in tsconfig.json should mirror the paths in your package.json file, but with an extra `/*` at the end of both the keys and values.
 
 Now, both TypeScript and module-alias understand your custom module paths and aliases. If you were to add a package to this monorepo, you'll need to:
 1. Add a new alias in the `tsconfig.json` mentioned before
