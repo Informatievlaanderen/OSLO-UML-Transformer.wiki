@@ -12,7 +12,7 @@ Next, you'll need to add your custom paths and aliases to your package.json file
 ```
 
 
-In this example, @root will resolve to the project root, `@oslo-core` will resolve to the lib directory.
+In this example, @oslo-core will resolve to the project root, `@oslo-core` will resolve to the lib directory.
 
 > Note: The paths are relative to the location of the package.json file.
 
