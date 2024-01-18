@@ -24,7 +24,7 @@ import type { IConfiguration } from '@oslo-core/interfaces/IConfiguration';
 ```
 
 ### Registering Aliases at Runtime
-module-alias needs to register the aliases at runtime. To do this, add the following line to the main entry point of your application:
+`module-alias` needs to register the aliases at runtime. To do this, add the following line to the main entry point of your application:
 ```ts
 import 'module-alias/register';
 ````
