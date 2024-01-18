@@ -6,7 +6,7 @@ Welcome to the "Getting Started" guide for the OSLO UML Transformer! This guide 
 
 Before diving into the OSLO UML Transformer, it's important to ensure that you have the following prerequisites in installed:
 
-1. [NodeJS](https://nodejs.org/en), version 14 or higher
+1. [NodeJS](https://nodejs.org/en), version 18 or higher
 2. Local copy of the OSLO UML Transformer repo. This can be accomplished by downloading the repository as a [ZIP file](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/archive/refs/heads/main.zip) or by cloning it, using the following command `git@github.com:Informatievlaanderen/OSLO-UML-Transformer.git`
 
 **Note**: each tool of this repository is also published on NPM. Head to the README.md of a tool for installation and usage instructions.
