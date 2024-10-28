@@ -16,8 +16,7 @@ Before diving into the OSLO UML Transformer, it's important to ensure that you h
 To get started with the OSLO UML Transformer, follow these steps:
 
 1. Install the necessary dependencies by running the `npm install` command in the root folder.
-2. Link the local packages together and install remaining package dependencies by running `npm run bootstrap`
-3. Compile to Typescript code to Javascript with the following command: `npm run build`
+2. Compile to Typescript code to Javascript with the following command: `npm run build`
 
 With these initial steps, you are now able to run the converter or generators. The subsequent sections will help you transform an Enterprise Architect UML  diagram (that used the OSLO modelling rules) into various artefacts.
 
