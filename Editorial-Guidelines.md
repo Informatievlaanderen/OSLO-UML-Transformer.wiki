@@ -7,7 +7,7 @@ The converter creates a URI registry for every element, attribute, … in the mo
 
 #### Fix
 
-Make sure the range is set to an element that is present in the model or add it to the model. If there is already a type defined on an object that should be present in the model, try reselecting that type.
+Make sure the range is set to an element that is present in the model or add it to the model. If there is already a type defined on an object that should be present in the model, try reselecting that type. The video below demonstrates how you can do this.
 
 TODO ADD VIDEO HERE
 
@@ -29,4 +29,27 @@ It is possible to set a `package` tag on an attribute, but it must be the name o
 
 #### Fix
 If there is no uri tag, decide which `package` tag should be set
+
+### `[AttributeConverterHandler]: Unable to find domain for attribute with EA guid`
+
+#### Description
+This error can be thrown for multiple reasons
+
+1. Domain element is not defined in the model
+2. Domain element is defined in the model, but has an ignore tag
+
+**Note**: this error is often thrown for elements that are included in the model, but not on the diagram. The converter extracts everything, filters objects with an ignore tag and then assigns URIs to all the remaining elements. It is often the case that the element for which the error is thrown is not relevant for the diagram. An action item will be created to discuss this
+
+#### Fix
+
+1. Define the element
+2. If an ignore tag is set, an element is not processed by the converter at all, so set the domain to an element that is defined and not ignored.
+
+### `UML model does not contain a diagram with name XXX`
+
+#### Description
+If the converter can’t find the diagram, it throw this error. 
+
+#### Fix
+Make sure that the name of the diagram is set in the config file of the thema-repository and that the said diagram exists in the model.
 
