@@ -13,10 +13,10 @@ npm install --g lerna
 
 ### Basic Usage
 1. Bootstrap the project
-Lerna allows you to link any cross-dependencies, install all node_modules for each package, and also hoist common dependencies to the root of your project:
+We use a thing called [Workspaces](https://docs.npmjs.com/cli/v8/using-npm/workspaces) to link any cross-dependencies. This allows us to install all node_modules for each package, and also hoist common dependencies to the root of your project. This was previously done by using `lerna bootstrap` but the `bootstrap` command got deprecated in favour of the NPM solution. This process is done by running:
 
 ```bash
-npm run bootstrap
+npm install
 ```
 
 2. Add a new package
