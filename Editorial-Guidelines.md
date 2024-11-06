@@ -1,3 +1,28 @@
+## FAQ
+
+### Not all my classes are shown in the generated output?
+
+> During the process, we apply some filtering to the classes that are shown and which ones aren't. The classes we show are:
+**Entities**
+* Classes with scope `https://data.vlaanderen.be/id/concept/scope/InPublicationEnvironment` and `https://data.vlaanderen.be/id/concept/scope/InPackage`. Classes with another scope, for example `https://data.vlaanderen.be/id/concept/scope/External` are not shown by default. 
+
+### I want to have an overview of all classes?
+
+> It's possible to disable the filtering we apply, as mentioned above. In order to do so, you can disable the filtering in the publication point. When doing so, all classes will be shown in the generated HTML. 
+
+```json
+  {
+    "urlref": "/doc/applicatieprofiel/kindfiche/ontwerpstandaard/2024-06-03",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-kindFiche",
+     ...
+    "webuniversumgenerator": {
+      "parameters": "--applyFiltering false"
+    },
+    "dummy": "022"
+  },
+```
+
+
 ## Common Toolchain Errors
 
 ### `[AttributeConverterHandler]: Unable to get the URI for the range of attribute`
