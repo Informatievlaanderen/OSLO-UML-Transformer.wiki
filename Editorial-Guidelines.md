@@ -1,6 +1,6 @@
 ## FAQ
 
-### Not all my classes are shown in the generated output?
+### Not all my classes are shown in the generated HTML?
 
 > During the process, we apply some filtering to the classes that are shown and which ones aren't. The classes we show are:
 **Entities**
@@ -14,7 +14,6 @@
   {
     "urlref": "/doc/applicatieprofiel/kindfiche/ontwerpstandaard/2024-06-03",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-kindFiche",
-     ...
     "webuniversumgenerator": {
       "parameters": "--applyFiltering false"
     },
@@ -22,6 +21,13 @@
   },
 ```
 
+### Not all my datatypes are shown in the generated HTML?
+> During the process, we apply some filtering to the datatypes that are shown and which ones aren't. The datatypes we show are:
+* All datatypes with a defined `scope`. If a scope is set, the item will be present in the generated HTML. The allowed scopes are defined [here](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/blob/main/packages/oslo-core/lib/enums/Scope.ts).
+
+### I want to have an overview of all datatypes?
+
+> Disable the `applyFiltering` flag in the publication point as described [here](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/wiki/Editorial-Guidelines/_edit#i-want-to-have-an-overview-of-all-classes)
 
 ## Common Toolchain Errors
 
