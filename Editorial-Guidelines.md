@@ -1,5 +1,10 @@
 ## FAQ
 
+### My run in the toolchain has failed, what can I do?
+> There are multiple things you can do whenever your run fails:
+* Check the CircleCI script. All the steps will be run through CircleCI. If one of the steps were to fail, CircleCI will show a red cross indicating the failure. It will also say at which step the transformation process failed. Click on the failed step to see what went wrong.
+* If the CircleCI isn't helpful, you can also check the generated reports in the `/report` directory of the `generated` repository on Github. This directory will contain the reports of all the different steps of the toolchain and its generated log files. Check to see what went wrong in the reports for the failed step. 
+
 ### Not all my classes are shown in the generated HTML?
 
 > During the process, we apply some filtering to the classes that are shown and which ones aren't. The classes we show are different between the application profile and a vocabulary:
