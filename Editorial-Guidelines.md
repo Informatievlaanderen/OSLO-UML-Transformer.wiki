@@ -54,6 +54,14 @@
 
 ## Common Toolchain Errors
 
+### `2024-11-07T13:15:20.407Z error: Unable to find the definition for property urn:oslo-toolchain:fe2e4fe185ee403591eeb5ada852fe8a90757e9fa712968bcc2bd52b885dbb80.` 
+
+#### Description
+This is a very generic error that can be shown in multiple steps of the toolchain. It means that the generator was unable to definition of a certain property out of the model. Typically this can happen when trying to run the toolchain for a model in a different language. 
+
+#### Fix
+You can use the given `urn` to look in the `jsonld` to see which property/class the toolchain is complaining for. Once you used the `urn` to find the conflicting class/property, fix it in the model itself.
+
 ### `[AttributeConverterHandler]: Unable to get the URI for the range of attribute`
 
 #### Description
