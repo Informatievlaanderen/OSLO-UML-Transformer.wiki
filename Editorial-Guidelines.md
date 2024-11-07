@@ -2,9 +2,14 @@
 
 ### Not all my classes are shown in the generated HTML?
 
-> During the process, we apply some filtering to the classes that are shown and which ones aren't. The classes we show are:
+> During the process, we apply some filtering to the classes that are shown and which ones aren't. The classes we show are different between the application profile and a vocabulary:
+#### AP
 **Entities**
-* Classes with scope `https://data.vlaanderen.be/id/concept/scope/InPublicationEnvironment` and `https://data.vlaanderen.be/id/concept/scope/InPackage`. Classes with another scope, for example `https://data.vlaanderen.be/id/concept/scope/External` are not shown by default. 
+* All classes are shown
+
+#### VOC
+**Entities**
+* Classes with scope `https://data.vlaanderen.be/id/concept/scope/InPublicationEnvironment`, `https://data.vlaanderen.be/id/concept/scope/InPackage`. Classes with another scope, for example `https://data.vlaanderen.be/id/concept/scope/External` are not shown by default. 
 
 ### I want to have an overview of all classes?
 
@@ -28,6 +33,19 @@
 ### I want to have an overview of all datatypes?
 
 > Disable the `applyFiltering` flag in the publication point as described [here](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/wiki/Editorial-Guidelines/_edit#i-want-to-have-an-overview-of-all-classes)
+
+
+### My generated RDF output has some issues?
+> Currenyly, it is possible that the generated RDF won't always be generated correctly. It is a known issue that association classes have an issue with them when trying to generate an RDF file for them. This however won't always be the case and it's adviced to validate the generated report for any potential errors. The screenshot below is an example of the errors logged by the `rdf-generator`.
+<img width="701" alt="Screenshot 2024-11-07 at 13 58 42" src="https://github.com/user-attachments/assets/faf26eb4-d27c-4fef-9b42-2ff4577c833c">
+
+
+
+### I'm trying to run my changes from the master branch in my thema-repository, but the toolchain fails?
+> From toolchain 4.x and onwards, there will be a strict rule on certain environments (such as production) where we expect there to be a branchtag available at all times. The screenshot below shows what is logged in the report if a branch is used.
+
+<img width="563" alt="Screenshot 2024-11-07 at 13 59 17" src="https://github.com/user-attachments/assets/cfee722a-8d75-4a27-856f-c4d3237d7486">
+
 
 ## Common Toolchain Errors
 
