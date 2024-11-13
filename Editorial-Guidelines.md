@@ -77,7 +77,7 @@ The converter creates a URI registry for every element, attribute, … in the mo
 
 Make sure the range is set to an element that is present in the model or add it to the model. If there is already a type defined on an object that should be present in the model, try reselecting that type. The video below demonstrates how you can do this.
 
-TODO ADD VIDEO HERE
+https://www.loom.com/share/0496c47d9bab43a9a885f3b1af1f53f2
 
 ### `TypeError [ERR_INVALID_URL]: Invalid URL`
 
