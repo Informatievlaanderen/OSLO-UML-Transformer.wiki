@@ -2,7 +2,7 @@
 
 In the new OSLOthema-repositories, there will be a "Github Action" available that you can run to convert you `.eap` file into a `OSLO-jsonld`. This is usually the step that will contain the most errors, compared to the latter steps. It could be useful to validate this step first, prior to validating the whole toolchain process to speed things up. If the Github action is not available for your thema-repository, please contact oslo-support@vlaanderen.be to enable it. The video below shows how you can run the validator directly from the browser without having to install any other software.
 
-
+https://www.loom.com/share/ca50152d6a6944dc971fe707828fabeb
 
 ## FAQ
 
