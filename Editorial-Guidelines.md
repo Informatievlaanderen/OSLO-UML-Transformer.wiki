@@ -57,6 +57,11 @@ https://www.loom.com/share/ca50152d6a6944dc971fe707828fabeb
 
 <img width="563" alt="Screenshot 2024-11-07 at 13 59 17" src="https://github.com/user-attachments/assets/cfee722a-8d75-4a27-856f-c4d3237d7486">
 
+### I want to use a commit SHA to publish my changes instead of a branch or a tag. How can I do this?
+You can find the full commit id when going to the detail page of a commit. The video belows demonstrates how you can find this one directly on Github.
+
+https://www.loom.com/share/4b8d1f9f89cc4ea69c0c5dbab041ac06
+
 
 ## Common Toolchain Errors
 
