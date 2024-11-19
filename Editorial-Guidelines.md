@@ -62,6 +62,12 @@ You can find the full commit id when going to the detail page of a commit. The v
 
 https://www.loom.com/share/4b8d1f9f89cc4ea69c0c5dbab041ac06
 
+### My generator (HTML, SHACL, webuniversum,...) has failed
+As the name implies the whole process is a chain of actions. If one of the first steps fails, for example the uml-converter, it's almost guaranteed 
+that the generators will fail as well, since these require the uml-converter output to exist. Depending on the strictness of the toolchain, it could happen the the process does not get interrupted when the uml-converter generator fails. It is recommended to also check the generated reports for each of the generators as these files will contain any remaining errors if they exist.
+The image below shows a report file for the `@oslo-flanders/json-webuniversum-generator`
+![Screenshot 2024-11-19 at 09 48 47](https://github.com/user-attachments/assets/af314b39-bbcc-40e9-8039-d822600b7030)
+
 
 ## Common Toolchain Errors
 
