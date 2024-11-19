@@ -6,6 +6,11 @@ https://www.loom.com/share/ca50152d6a6944dc971fe707828fabeb
 
 ## FAQ
 
+### I noticed that a branch called `master-node-toolchain` already exists for the thema-repository?
+The `master-node-toolchain` branch is branch that the technical team of OSLO used to validate some models, mostly models that existed in production. The technical errors are already taken care of in that branch. **IF** the repository hasn't had any changes to the `.eap` file in the main/master branch, you should use this branch as a starting point to validate the model in the toolchain. If there are more recent changes in the main/master branch, it's advised to use the main/master branch to not lose any semantic changes inside the `.eap` file that might have happened. Merging the two branches can be possible, but there is no guarantee that you'll get all changes correctly. 
+
+Once your model has been fully validated, the branch `master-node-toolchain` can be deleted from the thema-repository since they're no longe relevant.
+
 ### My run in the toolchain has failed, what can I do?
 > There are multiple things you can do whenever your run fails:
 * Check the CircleCI script. All the steps will be run through CircleCI. If one of the steps were to fail, CircleCI will show a red cross indicating the failure. It will also say at which step the transformation process failed. Click on the failed step to see what went wrong.
