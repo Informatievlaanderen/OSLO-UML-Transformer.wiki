@@ -18,4 +18,6 @@ The Wiki covers a wide range of topics related to the OSLO UML Transformer. Here
 
 4. Troubleshooting: Common issues and their solutions, along with troubleshooting tips and techniques to help you overcome any challenges you may encounter while using the OSLO UML Transformer.
 
+5. [FAQ](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/wiki/Editorial-Guidelines) for common issues whilst running the toolchain. This can be handy for both developers as editors.
+
 We encourage you to explore the different sections of this Wiki to make the most of the OSLO UML Transformer.
