@@ -73,6 +73,9 @@ that the generators will fail as well, since these require the uml-converter out
 The image below shows a report file for the `@oslo-flanders/json-webuniversum-generator`
 ![Screenshot 2024-11-19 at 09 48 47](https://github.com/user-attachments/assets/af314b39-bbcc-40e9-8039-d822600b7030)
 
+### My HTML from OSLO-toolchain 3 contains less entities than the one generated from OSLO-toolchain 4?
+> There are some differences between the generated output from OSLO-toolchain 3.x versus the one generated from OSLO-toolchain 4.x. A known example is that some entities referring to `skos:concept` are not shown in the generated output of OSLO-toolchain 3.x but are shown in the generated output of OSLO-toolchain 4.x. The general rule of thumb is to decide whether the extra generated entities are causing an issue for the output and make a decision on if changes are required or not. 
+
 
 ## Common Toolchain Errors
 
@@ -137,3 +140,22 @@ If the converter can’t find the diagram, it throw this error.
 #### Fix
 Make sure that the name of the diagram is set in the config file of the thema-repository and that the said diagram exists in the model.
 
+### `error: No range found for attribute urn:oslo-toolchain:1dd9bb236c6852c1102b2d79022cba32ec08dbd18ab8ade1840fc050415954a4`
+
+#### Description
+This is an error that can occur in the generators, such as `context-generator`, `shacl-generator`,... This means that there is no `range` found in the extracted `jsonld` from the `uml-extractor`. 
+
+#### Fix
+There are multiple possibilities for this error. 
+* Make sure there is a range defined in Enterprise Architect for this specific element. If there isn't one, add one. You can check which element is causing the issue by clicking on the link inside the `report` file on Github. 
+* If there is a range defined, make sure that there are no `ignore` tags set to `True` or `true` for the range it's referring to. Entities with `ignore` set to true won't be picked up in the UML-extractor step. 
+
+### `error: No label found for domain urn:oslo-toolchain:441dcaaa603009db05330085069a3c6eb81324b27eb04e36f1dc604fd10e4568`
+
+#### Description  
+This is an error that can occur in the generators, such as `context-generator`, `shacl-generator`,... This means that there is no `label` found in the extracted `jsonld` from the `uml-extractor`.
+
+#### Fix
+There are multiple possibilites for this error.
+* Make sure there is a label defined in Enterprise Architect for this specific element. If there isn't one, add one.You can check which element is causing the issue by clicking on the link inside the `report` file on Github.
+* This one can happen more often when generating in different languages. If you're generating for an English variant, make sure there also is an English label defined in Enterprise Architect. 
