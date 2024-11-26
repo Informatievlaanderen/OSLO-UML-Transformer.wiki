@@ -124,6 +124,7 @@ This error can be thrown for multiple reasons
 
 1. Domain element is not defined in the model
 2. Domain element is defined in the model, but has an ignore tag
+3. If the element refers to another package that's not relevant for your model, feel free to delete the element from the `.eap` file. 
 
 **Note**: this error is often thrown for elements that are included in the model, but not on the diagram. The converter extracts everything, filters objects with an ignore tag and then assigns URIs to all the remaining elements. It is often the case that the element for which the error is thrown is not relevant for the diagram. An action item will be created to discuss this
 
