@@ -79,7 +79,7 @@ The image below shows a report file for the `@oslo-flanders/json-webuniversum-ge
 
 ## Common Toolchain Errors
 
-### `2024-11-07T13:15:20.407Z error: Unable to find the definition for property urn:oslo-toolchain:fe2e4fe185ee403591eeb5ada852fe8a90757e9fa712968bcc2bd52b885dbb80.` 
+### `error: Unable to find the definition for property urn:oslo-toolchain:fe2e4fe185ee403591eeb5ada852fe8a90757e9fa712968bcc2bd52b885dbb80.` 
 
 #### Description
 This is a very generic error that can be shown in multiple steps of the toolchain. It means that the generator was unable to definition of a certain property out of the model. Typically this can happen when trying to run the toolchain for a model in a different language. 
@@ -160,3 +160,14 @@ This is an error that can occur in the generators, such as `context-generator`, 
 There are multiple possibilites for this error.
 * Make sure there is a label defined in Enterprise Architect for this specific element. If there isn't one, add one.You can check which element is causing the issue by clicking on the link inside the `report` file on Github.
 * This one can happen more often when generating in different languages. If you're generating for an English variant, make sure there also is an English label defined in Enterprise Architect. 
+
+### error: Found urn:oslo-toolchain:35d9a74c3040342eba0358d9c5c24d26a8af4f88e884e01344ad0259156dc95c in duplicates, meaning "Activiteit" is used multiple times as label.
+
+#### Description
+This is an error that can occur in the generators, such as the `context-generator`. This means that there are multiple labels with the same name. The `URI` linked to the label can be different. 
+
+#### Fix
+There are multiple possibilities for this error.
+* **If** this a standard that's actively being developed, consider renaming one of the conflicting labels to a different name to avoid any overlap between them.
+* If one of the conflicting label is present in one of the other packages within EA but is not actively being used in the chosen diagram, consider removing this element from one of the other packages. 
+* If all conflicting labels are active on the current diagram and can't be renamed, consider adding extra parantheses after the name of the label referring to the package it's originating from. For example "Activiteit (Omgevingsvergunning)" or "Activiteit (Annotaties)". 
