@@ -161,7 +161,7 @@ There are multiple possibilites for this error.
 * Make sure there is a label defined in Enterprise Architect for this specific element. If there isn't one, add one.You can check which element is causing the issue by clicking on the link inside the `report` file on Github.
 * This one can happen more often when generating in different languages. If you're generating for an English variant, make sure there also is an English label defined in Enterprise Architect. 
 
-### error: Found urn:oslo-toolchain:35d9a74c3040342eba0358d9c5c24d26a8af4f88e884e01344ad0259156dc95c in duplicates, meaning "Activiteit" is used multiple times as label.
+### `error: Found urn:oslo-toolchain:35d9a74c3040342eba0358d9c5c24d26a8af4f88e884e01344ad0259156dc95c in duplicates, meaning "Activiteit" is used multiple times as label.`
 
 #### Description
 This is an error that can occur in the generators, such as the `context-generator`. This means that there are multiple labels with the same name. The `URI` linked to the label can be different. 
