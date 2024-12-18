@@ -52,7 +52,7 @@ Once your model has been fully validated, the branch `master-node-toolchain` can
 
 
 ### My generated RDF output has some issues?
-> Currenyly, it is possible that the generated RDF won't always be generated correctly. It is a known issue that association classes have an issue with them when trying to generate an RDF file for them. This however won't always be the case and it's adviced to validate the generated report for any potential errors. The screenshot below is an example of the errors logged by the `rdf-generator`.
+> Currently, it is possible that the generated RDF won't always be generated correctly. It is a known issue that association classes have an issue with them when trying to generate an RDF file for them. This however won't always be the case and it's adviced to validate the generated report for any potential errors. The screenshot below is an example of the errors logged by the `rdf-generator`.
 <img width="701" alt="Screenshot 2024-11-07 at 13 58 42" src="https://github.com/user-attachments/assets/faf26eb4-d27c-4fef-9b42-2ff4577c833c">
 
 
