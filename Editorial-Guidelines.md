@@ -82,10 +82,20 @@ The image below shows a report file for the `@oslo-flanders/json-webuniversum-ge
 ### `error: Unable to find the definition for property urn:oslo-toolchain:fe2e4fe185ee403591eeb5ada852fe8a90757e9fa712968bcc2bd52b885dbb80.` 
 
 #### Description
-This is a very generic error that can be shown in multiple steps of the toolchain. It means that the generator was unable to definition of a certain property out of the model. Typically this can happen when trying to run the toolchain for a model in a different language. 
+This is a very generic error that can be shown in multiple steps of the toolchain. It means that the generator was unable to definition of a certain property out of the model. Typically this can happen when trying to run the toolchain for a model in a different language, but can also happen in the Dutch variant. 
 
 #### Fix
 You can use the given `urn` to look in the `jsonld` to see which property/class the toolchain is complaining for. Once you used the `urn` to find the conflicting class/property, fix it in the model itself.
+
+> I'm dealing with an association class that doesn't normally have a `definition` tag in EA?
+
+This is something that can happen when dealing with association classes. To support this, we've added support for a new tag in EA. These are
+* `source-definition-nl`
+* `target-definition-nl`
+
+if you add these tags to both the source and target respectively, the value of these tags will be treated just like the regular `definition-nl` would have been. Below is an example of how this has been done for an association class.
+<img width="802" alt="Screenshot 2024-12-18 at 18 59 04" src="https://github.com/user-attachments/assets/a53f5b0d-ce0b-4d66-943f-b8ce2eabb7fe" />
+
 
 ### `[AttributeConverterHandler]: Unable to get the URI for the range of attribute`
 
