@@ -127,6 +127,14 @@ It is possible to set a `package` tag on an attribute, but it must be the name o
 #### Fix
 If there is no uri tag, decide which `package` tag should be set
 
+### `Error: Unable to find the assigned URI for class XXXX which acts as a parent.`
+
+#### Description
+There is a parent class associated with an element in EA but the referenced parent class was not found in the extracted data from EA. 
+
+#### Fix
+Delete the `parentURI` tag from the element if the the parent element is not relevant or make sure the element which is being referred to is present in the diagram. 
+
 ### `[AttributeConverterHandler]: Unable to find domain for attribute with EA guid`
 
 #### Description
