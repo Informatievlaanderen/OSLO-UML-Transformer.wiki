@@ -151,6 +151,17 @@ This error can be thrown for multiple reasons
 1. Define the element
 2. If an ignore tag is set, an element is not processed by the converter at all, so set the domain to an element that is defined and not ignored.
 
+### `[ConnectorConverterHandler]: Can not determine the correct base URI for connector (toegekendDoor) and the fallback URI (http://todo.com/) will be assigned.`
+
+#### Description
+This is an error that can occur when there is a connector between an imported entity from another model and an entity from the current active model. If the URI is not hardcoded on the connector itself, the toolchain will try and generate a URI for the connector, but because we're connecting two entities from different packages, it does not know which package to use where. 
+<img width="314" alt="Screenshot 2025-03-03 at 10 14 08" src="https://github.com/user-attachments/assets/d365a74c-c598-4362-92a7-4ee0428a793b" />
+
+#### Fix
+Set a `package` tag to the conflicting connector containing the name of the package the connector belongs to. 
+<img width="375" alt="Screenshot 2025-03-03 at 10 23 55" src="https://github.com/user-attachments/assets/5371b57d-5982-4c2a-a0c8-9ca2e3631ef1" />
+It's probably also possible to set a hardcoded URI to this connector, but that has some drawbacks in regards to reusability and flexibility. 
+
 ### `UML model does not contain a diagram with name XXX`
 
 #### Description
