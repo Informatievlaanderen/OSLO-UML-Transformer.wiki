@@ -162,6 +162,7 @@ This is an error that can occur when there is a connector between an imported en
 Set a `package` tag to the conflicting connector containing the name of the package the connector belongs to. 
 
 <img width="375" alt="Screenshot 2025-03-03 at 10 23 55" src="https://github.com/user-attachments/assets/5371b57d-5982-4c2a-a0c8-9ca2e3631ef1" />
+
 It's probably also possible to set a hardcoded URI to this connector, but that has some drawbacks in regards to reusability and flexibility. 
 
 ### `UML model does not contain a diagram with name XXX`
