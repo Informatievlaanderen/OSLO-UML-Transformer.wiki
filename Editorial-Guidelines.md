@@ -214,3 +214,11 @@ This is an information log that is shown when the toolchain is trying to convert
 #### Fix
 Analyse if the connector is one that should be present in the output or not. If it shouldn't be, you can ignore this information log since it's not relevant for your model. If it should have been handled, make sure to add a role to the connector.
 
+### `info: [ConnectorConverterHandler]: Ignoring hidden connector (Model:Domain Model:OSLO²_vocabularium:OSLO-Organisatie:Organisatie:(Organisatie -> Object))`
+
+#### Description
+This is an information log that is shown whenever a connector is set to hidden in Enterprise Architect. A hidden connector is not visible on the diagram but does still exist inside the EA database, which means that it does get exported when running the toolchain. However, as the log indicates, the connector gets skipped. 
+
+#### Fix
+If you expected the connector to be present in the generated output, make sure to unhide this connector. If it's no longer set to `hidden` the connector will be converted and be present inside the generated output.
+
