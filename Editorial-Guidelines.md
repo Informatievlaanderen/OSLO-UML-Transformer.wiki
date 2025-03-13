@@ -203,3 +203,14 @@ There are multiple possibilities for this error.
 * **If** this a standard that's actively being developed, consider renaming one of the conflicting labels to a different name to avoid any overlap between them.
 * If one of the conflicting label is present in one of the other packages within EA but is not actively being used in the chosen diagram, consider removing this element from one of the other packages. 
 * If all conflicting labels are active on the current diagram and can't be renamed, consider adding extra parantheses after the name of the label referring to the package it's originating from. For example "Activiteit (Omgevingsvergunning)" or "Activiteit (Annotaties)". 
+
+## Common Toolchain info
+
+### `info: Connector Model:Domain Model:OSLO²_vocabularium:OSLO-Generiek:VersieVolgensGeldigeTijd:(VersieVolgensGeldigeTijd -> Versie) is not an association with a source role. Ignoring this connector.`
+
+#### Description
+This is an information log that is shown when the toolchain is trying to convert all the connectors inside the requested model and notices that one of the connectors does not have a role associated with it. 
+
+#### Fix
+Analyse if the connector is one that should be present in the output or not. If it shouldn't be, you can ignore this information log since it's not relevant for your model. If it should have been handled, make sure to add a role to the connector.
+
