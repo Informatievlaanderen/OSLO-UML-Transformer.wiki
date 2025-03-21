@@ -135,7 +135,7 @@ There is a parent class associated with an element in EA but the referenced pare
 #### Fix
 Delete the `parentURI` tag from the element if the the parent element is not relevant or make sure the element which is being referred to is present in the diagram. 
 
-### `[AttributeConverterHandler]: Unable to find domain for attribute with EA guid`
+### `[AttributeConverterHandler]: Unable to find domain object for attribute with EA guid`
 
 #### Description
 This error can be thrown for multiple reasons
