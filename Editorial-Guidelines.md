@@ -96,6 +96,13 @@ This is something that can happen when dealing with association classes. To supp
 if you add these tags to both the source and target respectively, the value of these tags will be treated just like the regular `definition-nl` would have been. Below is an example of how this has been done for an association class.
 <img width="802" alt="Screenshot 2024-12-18 at 18 59 04" src="https://github.com/user-attachments/assets/a53f5b0d-ce0b-4d66-943f-b8ce2eabb7fe" />
 
+### Error: Unable to find the association class object for connector with path Model:SSN/SOSA:Observatie:(Observatie -> Observatie).
+
+#### Description
+The converter tries to link a connector to a specific class object, but the object can not be found inside the model. In this case, an association class.
+
+#### Fix
+Make sure that the association class is present inside the model. In the past, this error has occurred when the wrong connector type (association class) was used inside EA in stead of the required connector (association) to define a self-relation.
 
 ### `[AttributeConverterHandler]: Unable to get the URI for the range of attribute`
 
