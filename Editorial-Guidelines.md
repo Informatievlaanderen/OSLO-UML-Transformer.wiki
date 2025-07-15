@@ -203,7 +203,7 @@ There are multiple possibilities for this error.
 * If one of the conflicting label is present in one of the other packages within EA but is not actively being used in the chosen diagram, consider removing this element from one of the other packages. 
 * If all conflicting labels are active on the current diagram and can't be renamed, consider adding extra parantheses after the name of the label referring to the package it's originating from. For example "Activiteit (Omgevingsvergunning)" or "Activiteit (Annotaties)". 
 
-### Unable to find the assigned URI for internal class XXX which acts as a parent.
+### `Unable to find the assigned URI for internal class XXX which acts as a parent.`
 
 #### Description
 This happens during the webuniversum-generator step. There is parent class associated with an element in EA but the referenced internal parent class was not found in the extracted information. 
