@@ -134,14 +134,6 @@ It is possible to set a `package` tag on an attribute, but it must be the name o
 #### Fix
 If there is no uri tag, decide which `package` tag should be set
 
-### `warn: Unable to find the assigned URI for class XXXX which acts as a parent.`
-
-#### Description
-There is a parent class associated with an element in EA but the referenced parent class was not found in the extracted data from EA. 
-
-#### Fix
-Delete the `parentURI` tag from the element if the the parent element is not relevant or make sure the element which is being referred to is present in the diagram. 
-
 ### `[AttributeConverterHandler]: Unable to find domain object for attribute with EA guid`
 
 #### Description
@@ -210,6 +202,32 @@ There are multiple possibilities for this error.
 * **If** this a standard that's actively being developed, consider renaming one of the conflicting labels to a different name to avoid any overlap between them.
 * If one of the conflicting label is present in one of the other packages within EA but is not actively being used in the chosen diagram, consider removing this element from one of the other packages. 
 * If all conflicting labels are active on the current diagram and can't be renamed, consider adding extra parantheses after the name of the label referring to the package it's originating from. For example "Activiteit (Omgevingsvergunning)" or "Activiteit (Annotaties)". 
+
+### Unable to find the assigned URI for internal class XXX which acts as a parent.
+
+#### Description
+This happens during the webuniversum-generator step. There is parent class associated with an element in EA but the referenced internal parent class was not found in the extracted information. 
+
+#### Fix
+Delete the `parentURI` tag from the element if the the parent element is not relevant or make sure the element which is being referred to is present in the diagram.
+
+## Common Toolchain warnings
+
+### `warn: Unable to find the assigned URI for class XXXX which acts as a parent.`
+
+#### Description
+There is a parent class associated with an element in EA but the referenced parent class was not found in the extracted data from EA. 
+
+#### Fix
+Delete the `parentURI` tag from the element if the the parent element is not relevant or make sure the element which is being referred to is present in the diagram. 
+
+### Unable to find the assigned URI for external class XXX which acts as a parent. Using original URI as fallback.
+
+#### Description
+This happens during the webuniversum-generator step. When an element has a specific parent entity linked to it, the webuniversum will try to link this specific element to that parent. In this case, it's an external class, which is not present inside the spec itself, but instead inside the external namespace. The HTML page will link to the external class in this case.
+
+#### Fix
+This is not a problem, as long as it was a choice by the editor. If the element should link to a parent class within the specification, you might need to validate the assignedURI of the parent.
 
 ## Common Toolchain info
 
