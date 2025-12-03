@@ -247,3 +247,9 @@ This is an information log that is shown whenever a connector is set to hidden i
 #### Fix
 If you expected the connector to be present in the generated output, make sure to unhide this connector. If it's no longer set to `hidden` the connector will be converted and be present inside the generated output.
 
+### `2025-12-03T14:35:06.732Z info: Connector Model:OSLO-Weg-basis:INSPIRE-Network:Linkset:(Linkset -> Netwerkelement) is not an association with a source role. Ignoring this connector.`
+
+#### Description
+
+#### Fix
+
