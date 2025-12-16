@@ -56,3 +56,7 @@ If you add a module to the `devDependencies` or `dependencies` in the root `pack
     "test:integration": "lerna run test:integration",
 }
 ```
+
+#### Enumerations
+
+Enumerations are tricky. Historically enumerations were never included in the generated out from the `ea-converter`. Instead, they were handled as a `Class` datatype. Every generator afterwards assumes that the enumerations are also included within the classes. Since https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/199 `enumerations` are also present as a separate entity in the generated output. We did not want to change the behaviour of the enumerations in classes to not break how classes work in the latter generators. If we decide at some point to make it so that enumerations are only taken care of separately, we need to slightly rework the latter generators as well to still include the enumerations.
