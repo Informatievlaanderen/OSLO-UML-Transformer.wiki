@@ -1,5 +1,9 @@
 # Technical Guidelines for developers
 
+## Architecture 
+
+![overview](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/blob/main/documentation/overview.png)
+
 ## Lerna
 [Lerna](https://lerna.js.org/) is a popular tool for managing JavaScript projects with multiple packages, optimizing the workflow around managing multi-package repositories with git and your package manager.
 
