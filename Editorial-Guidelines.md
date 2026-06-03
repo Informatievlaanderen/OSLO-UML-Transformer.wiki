@@ -140,7 +140,7 @@ If there is no uri tag, decide which `package` tag should be set
 This error can be thrown for multiple reasons
 
 1. Domain element is not defined in the model
-2. Domain element is defined in the model, but has an ignore tag
+2. Domain element is defined in the model, but has an ignore tag. This can be higher in the model tree or in a different package. Make sure to follow the path that's given when this log occurs. For example: Model:Domain Model:OSLO-Sonderingen:CPT:nulpunt.
 3. If the element refers to another package that's not relevant for your model, feel free to delete the element from the `.eap` file. 
 
 **Note**: this error is often thrown for elements that are included in the model, but not on the diagram. The converter extracts everything, filters objects with an ignore tag and then assigns URIs to all the remaining elements. It is often the case that the element for which the error is thrown is not relevant for the diagram. An action item will be created to discuss this
@@ -148,7 +148,7 @@ This error can be thrown for multiple reasons
 #### Fix
 
 1. Define the element
-2. If an ignore tag is set, an element is not processed by the converter at all, so set the domain to an element that is defined and not ignored.
+2. If an ignore tag is set, an element is not processed by the converter at all, so set the domain to an element that is defined and not ignored or set the ignore tag to false / delete the tag.
 
 ### `[ConnectorConverterHandler]: Can not determine the correct base URI for connector (toegekendDoor) and the fallback URI (http://todo.com/) will be assigned.`
 
