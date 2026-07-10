@@ -247,7 +247,7 @@ This is an information log that is shown whenever a connector is set to hidden i
 #### Fix
 If you expected the connector to be present in the generated output, make sure to unhide this connector. If it's no longer set to `hidden` the connector will be converted and be present inside the generated output.
 
-### `warn: [SwaggerGenerationService]: Schema already exists for the label Locatieaanduidingtype and will be overwritten.
+### `warn: [SwaggerGenerationService]: Schema already exists for the label Locatieaanduidingtype and will be overwritten.`
 
 #### Description
 This is a warning that gets thrown during the swagger generation service. It means that the there are multiple classes or datatypes that use the same label, causing an overlap in the schema generation of swagger. 
