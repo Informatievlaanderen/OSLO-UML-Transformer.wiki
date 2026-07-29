@@ -211,6 +211,23 @@ This happens during the webuniversum-generator step. There is parent class assoc
 #### Fix
 Delete the `parentURI` tag from the element if the the parent element is not relevant or make sure the element which is being referred to is present in the diagram.
 
+### ``
+
+#### Description
+
+The SHACL validator handles redefines and subsets, some EAP files contain them (in any package, not just the used classes on the diagram). If the redefine/subset link between attributes or classes is broken, this error appears.
+
+#### Fix
+
+Repair used redefines/subsets or remove them if they are in an unused package.
+
+```
+SELECT * FROM ((t_object p
+INNER JOIN t_attribute a ON p.Object_ID = a.Object_ID)
+INNER JOIN t_xref x ON x.Client = a.EA_Guid)
+where x.Behavior ="redefinedProperty"
+```
+
 ## Common Toolchain warnings
 
 ### `warn: Unable to find the assigned URI for class XXXX which acts as a parent.`
