@@ -1,4 +1,4 @@
-# 2026 Year in Review -- OSLO UML Transformer
+# 2026
 
 > A Diataxis-styled overview of all additions, improvements, and fixes delivered in 2026.
 
