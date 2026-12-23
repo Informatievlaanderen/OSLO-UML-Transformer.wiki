@@ -28,6 +28,7 @@ All pull requests merged in 2026, plus meaningful direct commits to the main bra
 | [`e12a18b`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/e12a18bbf73c54c5aa29a7fa959c8463b4ef2ce5) | Converter: connector and cardinality fixes | [Core > Connector and cardinality fixes](#connector-and-cardinality-fixes) |
 | [`7883d13`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/7883d137c0adc9887da72000b6a1a28b7a94064e) | Core: DataTypes exposure and OutputFormat extensions | [Core > DataTypes exposure and OutputFormat](#datatypes-exposure-and-outputformat) |
 | [`55ef319`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/55ef31999a075a90fc03c175c0d9f5eb0b88a3e1) | Core: prefix.cc caching and findAllAttributes expansion | [Core > Prefix caching and attribute expansion](#prefix-caching-and-attribute-expansion) |
+| [#210](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/210) | Centralised yargs argument parsing | [Core > Centralised yargs instance](#centralised-yargs-instance) |
 
 ### March
 
@@ -59,6 +60,7 @@ All pull requests merged in 2026, plus meaningful direct commits to the main bra
 | [#227](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/227) | Add new URIs based on ThermAI | [Whitelist > ThermAI URIs](#thermai-uris) |
 | [#228](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/228) | Add isAbstractClass and isRootClass flags | [Core > Abstract and root classes](#abstract-and-root-classes) |
 | [#229](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/229) | Fix URIs Belgif and data.vlaanderen.be | [Whitelist > URI fixes](#uri-fixes) |
+| [`b5aad5b`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/b5aad5b1711ad042ae1b5b48deea90be85010908) | geonames ontology added to whitelist | [Whitelist > geonames](#geonames) |
 | [#232](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/232) | Fix root and abstract class propagation | [Core > Abstract and root class propagation](#abstract-and-root-class-propagation) |
 | [#233](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/233) | Toolchain fixes (circular dep, DataTypes) | [Core > Toolchain fixes](#toolchain-fixes) |
 
@@ -93,6 +95,7 @@ All pull requests merged in 2026, plus meaningful direct commits to the main bra
 | PR / Commit | Title | Detail |
 |---|---|---|
 | [`b983fde`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/b983fde823f957f2589363b924f4e62c869102ff) | saref4watr added to whitelist | [Whitelist > saref4watr](#saref4watr) |
+| [`fb3b98c`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/fb3b98c487724f112f82b4f4c952e93d2b2ac899) | DPV added to whitelist | [Whitelist > DPV](#dpv) |
 | [`e962573`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/e9625737c0b1dd78822d796d6f09c35989197aeb) | URN logging improvement in jsonld-validation | [Validation > URN logging](#urn-logging) |
 | [#258](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/258) | XSD language support | [Generators > XSD language type](#xsd-language-type) |
 | [#260](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/260) | Exclude enums from class schemas | [Generators > Exclude enums from schemas](#exclude-enums-from-schemas) |
@@ -149,6 +152,7 @@ All pull requests merged in 2026, plus meaningful direct commits to the main bra
 | [#306](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/306) | Embed ProblemDetail via side diagrams | [Generators > Side diagrams](#side-diagrams) |
 | [#308](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/308) | Allow literals without @type | [Generators > Literals without type](#literals-without-type) |
 | [#309](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/309) | Add ontologies for AWV | [Whitelist > AWV ontologies](#awv-ontologies) |
+| [`eaaceed`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/eaaceed3af1e2abfa6dfbfd00ec85929de52aec9) | FIBO Contracts added to whitelist | [Whitelist > FIBO Contracts](#fibo-contracts) |
 | [#310](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/310) | Static asset overrule checker | [Tests > Static asset checker](#static-asset-checker) |
 | [#311](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/311) | Nested concept schemes | [Generators > Nested concept schemes](#nested-concept-schemes) |
 | [#312](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/312) | Keep skos:Concept shapes with attributes | [Generators > SKOS Concept shape fix](#skos-concept-shape-fix) |
@@ -158,6 +162,7 @@ All pull requests merged in 2026, plus meaningful direct commits to the main bra
 | PR / Commit | Title | Detail |
 |---|---|---|
 | [`f207b52`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/f207b522b662d5d3b252df1be01cf3179d89a989) | XHTML vocabulary added to whitelist | [Whitelist > XHTML vocabulary](#xhtml-vocabulary) |
+| [`20ae7cb`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/20ae7cb3f0eaff836728d602729c3ed6b8398d98) | Linked Art and EDTF added to whitelist | [Whitelist > Linked Art and EDTF](#linked-art-and-edtf) |
 | [`2bc9761`](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/commit/2bc97613fc9ef869371e670029332f664532a746) | overviewImageCount metadata flag for pipeline | [Generators > Overview image count](#overview-image-count) |
 | [#323](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/323) | Added default to @type pattern | [Generators > Default type pattern](#default-type-pattern) |
 
@@ -431,6 +436,11 @@ Direct commits -- February
 
 Cached prefix.cc lookup in `oslo-core` constants for performance. Expanded `findAllAttributes` to also search referenced classes, ensuring inherited attributes from referenced types are found.
 
+#### Centralised yargs instance
+[PR #210](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/210) -- February
+
+Created a centralised `createYargsInstance` function reused across all CLI tools to prevent duplicate parameter definitions and ensure consistent argument parsing behaviour.
+
 #### Code cleanup and type renaming
 Direct commits -- March
 
@@ -586,6 +596,11 @@ Added URN to logging in the JSON-LD validator. When reporting validation errors,
 
 Added new URIs to the whitelist based on the ThermAI project.
 
+#### geonames
+Direct commit -- April
+
+Added the [geonames](https://www.geonames.org/ontology#) ontology URI to the whitelist for geographical location concepts.
+
 #### URI fixes
 [PR #229](https://github.com/Informatievlaanderen/OSLO-UML-Transformer/pull/229) -- April
 
@@ -606,6 +621,11 @@ Direct commit -- July
 
 Added the SAREF4WATR (Smart Applications for Water) ontology to the whitelist.
 
+#### DPV
+Direct commit -- July
+
+Added the [Data Privacy Vocabulary (DPV)](https://w3id.org/dpv#) to the whitelist for privacy-related data models.
+
 #### Mobility namespace
 Direct commit -- September
 
@@ -616,6 +636,11 @@ Added `purl.eu/ns/mobility/` as a whitelisted namespace for mobility-related ont
 
 Added required ontologies for the Agency for Roads and Traffic (AWV).
 
+#### FIBO Contracts
+Direct commit -- November
+
+Added the [FIBO Contracts](https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/) ontology URI to the whitelist for financial and contractual data models.
+
 #### CloudEvents
 Direct commit -- November
 
@@ -625,6 +650,11 @@ Added the CloudEvents URI to the whitelist for event-driven architecture models.
 Direct commit -- December
 
 Added the XHTML vocabulary to the whitelist.
+
+#### Linked Art and EDTF
+Direct commit -- December
+
+Added the [Linked Art](https://linked.art/) and [EDTF](https://www.loc.gov/standards/datetime/) (Extended Date/Time Format) URIs to the whitelist for cultural heritage and temporal data models.
 
 ---
 
@@ -661,8 +691,10 @@ Beyond the items listed above, the following changes were made throughout 2026.
 | `DPV` (Data Privacy Vocabulary) | July |
 | `saref4watr` | July |
 | `purl.eu/ns/mobility/` | September |
-| `XHTML` vocabulary | December |
+| `FIBO Contracts` | November |
 | `CloudEvents` | November |
+| `XHTML` vocabulary | December |
+| `Linked Art & EDTF` | December |
 
 ### Documentation and tooling
 
@@ -918,7 +950,7 @@ gantt
 |---|---|
 | Commits | ~850 |
 | Pull requests merged | 56 |
-| Meaningful direct commits tracked | 30+ |
+| Meaningful direct commits tracked | 34+ |
 | New packages | 4+ |
 | New CLI flags | 15+ |
 | Dependency upgrades | 20+ |
